@@ -1,0 +1,15 @@
+body {
+  padding: 12px;
+  font-size: 12px;
+  color: var(--uxp-host-text-color, #d0d0d0);
+  background-color: var(--uxp-host-background-color, #232323);
+}
+.row { display: flex; flex-direction: column; align-items: flex-start; margin-bottom: 10px; }
+sp-picker { width: 100%; max-width: 360px; }
+.label { opacity: 0.7; margin-bottom: 2px; }
+.value { word-wrap: break-word; }
+.buttons { display: flex; flex-direction: row; flex-wrap: wrap; margin-top: 4px; }
+.buttons sp-button { margin-right: 8px; margin-bottom: 8px; }
+#status { margin-top: 8px; }
+#details { margin-top: 6px; opacity: 0.8; white-space: pre-wrap; word-wrap: break-word; }
+#details.long { overflow-y: auto; max-height: 260px; }
